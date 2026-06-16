@@ -1,0 +1,191 @@
+{
+  "Large Language Model (LLM)<SEP>Retrieval Augmented Generation (RAG)": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Large Language Model (LLM)<SEP>Retrieval Augmented Generation (RAG)"
+  },
+  "Knowledge Base<SEP>Retriever": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Base<SEP>Retriever"
+  },
+  "Augmented Prompt<SEP>Reader/Generator": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Augmented Prompt<SEP>Reader/Generator"
+  },
+  "Knowledge Sources<SEP>Retrieval Augmented Generation (RAG)": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Sources<SEP>Retrieval Augmented Generation (RAG)"
+  },
+  "Retriever<SEP>Vector Similarity Search": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Retriever<SEP>Vector Similarity Search"
+  },
+  "Knowledge Base<SEP>Vector Embeddings": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Base<SEP>Vector Embeddings"
+  },
+  "HKUDS<SEP>LightRAG": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "HKUDS<SEP>LightRAG"
+  },
+  "Augmented Prompt<SEP>Knowledge Base Documents": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Augmented Prompt<SEP>Knowledge Base Documents"
+  },
+  "Query<SEP>Retriever": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Query<SEP>Retriever"
+  },
+  "Knowledge Graphs<SEP>LightRAG": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Graphs<SEP>LightRAG"
+  },
+  "RAG-Critic<SEP>Retrieval Augmented Generation (RAG)": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "RAG-Critic<SEP>Retrieval Augmented Generation (RAG)"
+  },
+  "LightRAG<SEP>Local Mode": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "LightRAG<SEP>Local Mode"
+  },
+  "Planning Agent<SEP>RAG-Critic": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Planning Agent<SEP>RAG-Critic"
+  },
+  "Keywords Matching<SEP>Retriever": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Keywords Matching<SEP>Retriever"
+  },
+  "Knowledge Graphs<SEP>Local Mode": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Graphs<SEP>Local Mode"
+  },
+  "Global Mode<SEP>LightRAG": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Global Mode<SEP>LightRAG"
+  },
+  "Execution Agent<SEP>RAG-Critic": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Execution Agent<SEP>RAG-Critic"
+  },
+  "Inaccurate Response<SEP>Planning Agent": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Inaccurate Response<SEP>Planning Agent"
+  },
+  "CriticRAG<SEP>LightRAG": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "CriticRAG<SEP>LightRAG"
+  },
+  "Knowledge Sources<SEP>RAG-Critic": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Sources<SEP>RAG-Critic"
+  },
+  "Execution Agent<SEP>Query Rewriting": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Execution Agent<SEP>Query Rewriting"
+  }
+}

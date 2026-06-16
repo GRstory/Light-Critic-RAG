@@ -1,0 +1,496 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d13" for="edge" attr.name="truncate" attr.type="string" />
+  <key id="d12" for="edge" attr.name="created_at" attr.type="long" />
+  <key id="d11" for="edge" attr.name="file_path" attr.type="string" />
+  <key id="d10" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d9" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d8" for="edge" attr.name="description" attr.type="string" />
+  <key id="d7" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d6" for="node" attr.name="truncate" attr.type="string" />
+  <key id="d5" for="node" attr.name="created_at" attr.type="long" />
+  <key id="d4" for="node" attr.name="file_path" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Retrieval Augmented Generation (RAG)">
+      <data key="d0">Retrieval Augmented Generation (RAG)</data>
+      <data key="d1">concept</data>
+      <data key="d2">The process enhanced by the technique of Retrieval-Augmented Generation, which uses external knowledge to improve LLM outputs.&lt;SEP&gt;A technique that enhances large language model outputs by retrieving relevant information from external knowledge sources.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Large Language Model (LLM)">
+      <data key="d0">Large Language Model (LLM)</data>
+      <data key="d1">artifact</data>
+      <data key="d2">The foundational model whose outputs are enhanced by the RAG system process.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Knowledge Sources">
+      <data key="d0">Knowledge Sources</data>
+      <data key="d1">content</data>
+      <data key="d2">External repositories containing documents that can be retrieved to augment LLM outputs.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Retriever">
+      <data key="d0">Retriever</data>
+      <data key="d1">component</data>
+      <data key="d2">A component responsible for finding relevant documents from a knowledge base.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Vector Similarity Search">
+      <data key="d0">Vector Similarity Search</data>
+      <data key="d1">method</data>
+      <data key="d2">A technique used by the Retriever to find relevant documents within a knowledge base.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Knowledge Base">
+      <data key="d0">Knowledge Base</data>
+      <data key="d1">artifact</data>
+      <data key="d2">A collection of indexed documents, typically stored using vector embeddings, for retrieval purposes.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Augmented Prompt">
+      <data key="d0">Augmented Prompt</data>
+      <data key="d1">data</data>
+      <data key="d2">The prompt formed by concatenating the original query with retrieved context documents.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Reader/Generator">
+      <data key="d0">Reader/Generator</data>
+      <data key="d1">component</data>
+      <data key="d2">A language model component that generates answers conditioned on both the user query and retrieved context.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="LightRAG">
+      <data key="d0">LightRAG</data>
+      <data key="d1">artifact</data>
+      <data key="d2">An advanced RAG framework developed by HKUDS that uses knowledge graphs alongside vector embeddings for retrieval.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="HKUDS">
+      <data key="d0">HKUDS</data>
+      <data key="d1">organization</data>
+      <data key="d2">The organization that developed the LightRAG framework.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Knowledge Graphs">
+      <data key="d0">Knowledge Graphs</data>
+      <data key="d1">concept</data>
+      <data key="d2">A structured system built during indexing by LightRAG, capturing entity relationships for contextually aware retrieval.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Vector Embeddings">
+      <data key="d0">Vector Embeddings</data>
+      <data key="d1">data</data>
+      <data key="d2">The format used to store and index documents within the Knowledge Base and utilized by LightRAG.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Local Mode">
+      <data key="d0">Local Mode</data>
+      <data key="d1">method</data>
+      <data key="d2">One of the query modes supported by LightRAG, which focuses on entity-specific retrieval.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Global Mode">
+      <data key="d0">Global Mode</data>
+      <data key="d1">method</data>
+      <data key="d2">A query mode supported by LightRAG that operates at the relationship level.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Hybrid Mode">
+      <data key="d0">Hybrid Mode</data>
+      <data key="d1">method</data>
+      <data key="d2">One of the multiple query modes available within the LightRAG framework.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Naive Mode">
+      <data key="d0">Naive Mode</data>
+      <data key="d1">method</data>
+      <data key="d2">One of the multiple query modes available within the LightRAG framework.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Mix Modes">
+      <data key="d0">Mix Modes</data>
+      <data key="d1">method</data>
+      <data key="d2">The final specified operational mode type supported by LightRAG for retrieval augmentation.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="RAG-Critic">
+      <data key="d0">RAG-Critic</data>
+      <data key="d1">artifact</data>
+      <data key="d2">A specialized framework originating from RUC-NLPIR that adds error detection and correction capabilities on top of RAG systems.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Planning Agent">
+      <data key="d0">Planning Agent</data>
+      <data key="d1">component</data>
+      <data key="d2">An agent within the RAG-Critic system responsible for analyzing errors and determining correction strategies.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Execution Agent">
+      <data key="d0">Execution Agent</data>
+      <data key="d1">component</data>
+      <data key="d2">An agent within the RAG-Critic system responsible for implementing fixes through targeted retrieval or answer regeneration.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="CriticRAG">
+      <data key="d0">CriticRAG</data>
+      <data key="d1">artifact</data>
+      <data key="d2">A combined framework that integrates LightRAG's graph-based retrieval with RAG-Critic's error correction workflow.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Keywords Matching">
+      <data key="d0">Keywords Matching</data>
+      <data key="d1">method</data>
+      <data key="d2">A technique used by the Retriever to find relevant documents from a knowledge base.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Incomplete Information">
+      <data key="d0">Incomplete Information</data>
+      <data key="d1">concept</data>
+      <data key="d2">An error where the retrieved context is insufficient to fully answer a query.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Irrelevant Information">
+      <data key="d0">Irrelevant Information</data>
+      <data key="d1">concept</data>
+      <data key="d2">An error where the retrieved documents are not related to the submitted query.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Erroneous Information">
+      <data key="d0">Erroneous Information</data>
+      <data key="d1">concept</data>
+      <data key="d2">An error indicating that the knowledge base contains factually incorrect content.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Incomplete Response">
+      <data key="d0">Incomplete Response</data>
+      <data key="d1">concept</data>
+      <data key="d2">A generated answer that omits necessary key information in response to a query.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Inaccurate Response">
+      <data key="d0">Inaccurate Response</data>
+      <data key="d1">concept</data>
+      <data key="d2">An answer containing factual or contextual errors, despite retrieval augmentation.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Irrelevant Response">
+      <data key="d0">Irrelevant Response</data>
+      <data key="d1">concept</data>
+      <data key="d2">A general error where the generated answer fails to address the actual question asked.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Verbose Response">
+      <data key="d0">Verbose Response</data>
+      <data key="d1">concept</data>
+      <data key="d2">An inappropriately long or repetitive generated response.</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Knowledge Base Documents">
+      <data key="d0">Knowledge Base Documents</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d2">The documents retrieved from the Knowledge Base are concatenated with the original query to form an augmented prompt.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Query">
+      <data key="d0">Query</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d2">When a user submits a query, it triggers the Retriever component's search operation.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <node id="Query Rewriting">
+      <data key="d0">Query Rewriting</data>
+      <data key="d3">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d2">The Execution Agent implements fixes, such as query rewriting or direct answer correction, determined by the Planning Agent.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1781156151</data>
+      <data key="d6" />
+    </node>
+    <edge source="Retrieval Augmented Generation (RAG)" target="Large Language Model (LLM)">
+      <data key="d7">1.0</data>
+      <data key="d8">RAG improves the output of LLMs by incorporating relevant information from external sources.</data>
+      <data key="d9">enhances,improves</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Retrieval Augmented Generation (RAG)" target="Knowledge Sources">
+      <data key="d7">1.0</data>
+      <data key="d8">The RAG system utilizes documents retrieved from external knowledge sources.</data>
+      <data key="d9">incorporates,retrieves from</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Retrieval Augmented Generation (RAG)" target="RAG-Critic">
+      <data key="d7">1.0</data>
+      <data key="d8">RAG-Critic adds an automatic error detection and correction layer on top of RAG systems.</data>
+      <data key="d9">adds layer on,corrects errors in</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Knowledge Sources" target="RAG-Critic">
+      <data key="d7">1.0</data>
+      <data key="d8">RAG-Critic analyzes and classifies RAG errors into a hierarchical taxonomy, including types like Incomplete Information and Irrelevant Response.</data>
+      <data key="d9">detects error in</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Retriever" target="Knowledge Base">
+      <data key="d7">1.0</data>
+      <data key="d8">The Retriever component searches the Knowledge Base to locate relevant documents for a query.</data>
+      <data key="d9">finds within,searches from</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Retriever" target="Vector Similarity Search">
+      <data key="d7">1.0</data>
+      <data key="d8">The Retriever can use Vector Similarity Search or Keyword Matching techniques.</data>
+      <data key="d9">uses method</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Retriever" target="Query">
+      <data key="d7">1.0</data>
+      <data key="d8">When a user submits a query, it triggers the Retriever component's search operation.</data>
+      <data key="d9">initiates search</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Retriever" target="Keywords Matching">
+      <data key="d7">1.0</data>
+      <data key="d8">The Retriever can use Vector Similarity Search or Keyword Matching techniques to find relevant documents.</data>
+      <data key="d9">uses method</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Knowledge Base" target="Vector Embeddings">
+      <data key="d7">1.0</data>
+      <data key="d8">The Knowledge Base typically indexes its document collection as vector embeddings.</data>
+      <data key="d9">indexes using,stores</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Augmented Prompt" target="Reader/Generator">
+      <data key="d7">1.0</data>
+      <data key="d8">The Reader/Generator uses the augmented prompt to generate answers based on both the query and retrieved documents.</data>
+      <data key="d9">conditions on,uses context from</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Augmented Prompt" target="Knowledge Base Documents">
+      <data key="d7">1.0</data>
+      <data key="d8">The documents retrieved from the Knowledge Base are concatenated with the original query to form an augmented prompt.</data>
+      <data key="d9">forms prompt</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="LightRAG" target="HKUDS">
+      <data key="d7">1.0</data>
+      <data key="d8">LightRAG is an advanced framework that was developed by HKUDS.</data>
+      <data key="d9">attributed to,developed by</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="LightRAG" target="Knowledge Graphs">
+      <data key="d7">1.0</data>
+      <data key="d8">LightRAG utilizes Knowledge Graphs during indexing to achieve better context awareness than standard chunk-based systems.</data>
+      <data key="d9">uses structure</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="LightRAG" target="Local Mode">
+      <data key="d7">1.0</data>
+      <data key="d8">The LightRAG framework supports multiple operational modes, including local mode.</data>
+      <data key="d9">supports mode</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="LightRAG" target="Global Mode">
+      <data key="d7">1.0</data>
+      <data key="d8">The LightRAG framework supports multiple operational modes, including global mode.</data>
+      <data key="d9">supports mode</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="LightRAG" target="CriticRAG">
+      <data key="d7">1.0</data>
+      <data key="d8">CriticRAG combines two systems: LightRAG handles initial retrieval while CRAG provides evaluation and correction.</data>
+      <data key="d9">combines with,integrates</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Knowledge Graphs" target="Local Mode">
+      <data key="d7">1.0</data>
+      <data key="d8">Local mode specifically focuses on entity-specific retrieval using the graph structure.</data>
+      <data key="d9">uses knowledge type</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="RAG-Critic" target="Planning Agent">
+      <data key="d7">1.0</data>
+      <data key="d8">The Planning Agent is a component within the RAG-Critic system that analyzes errors.</data>
+      <data key="d9">is part of</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="RAG-Critic" target="Execution Agent">
+      <data key="d7">1.0</data>
+      <data key="d8">The Execution Agent is a component within the RAG-Critic system responsible for implementing fixes.</data>
+      <data key="d9">is part of</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Planning Agent" target="Inaccurate Response">
+      <data key="d7">1.0</data>
+      <data key="d8">The Planning Agent determines the correction strategy necessary when an error like Inaccurate Response is detected.</data>
+      <data key="d9">determines strategy for</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Execution Agent" target="Query Rewriting">
+      <data key="d7">1.0</data>
+      <data key="d8">The Execution Agent implements fixes, such as query rewriting or direct answer correction, determined by the Planning Agent.</data>
+      <data key="d9">implements fix for</data>
+      <data key="d10">doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000</data>
+      <data key="d11">unknown_source</data>
+      <data key="d12">1781156151</data>
+      <data key="d13" />
+    </edge>
+  </graph>
+</graphml>

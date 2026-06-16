@@ -1,0 +1,35 @@
+Retrieval-Augmented Generation (RAG)
+
+Retrieval-Augmented Generation (RAG) is a technique that enhances large language model (LLM) outputs by incorporating relevant information retrieved from external knowledge sources. Instead of relying solely on the model's parametric knowledge, RAG systems retrieve relevant documents at query time and use them as context for generation.
+
+Core Components of RAG:
+1. Retriever: Finds relevant documents from a knowledge base using vector similarity search or keyword matching.
+2. Reader/Generator: A language model that generates answers conditioned on both the query and retrieved documents.
+3. Knowledge Base: A collection of documents indexed for retrieval, typically stored as vector embeddings.
+
+How RAG Works:
+When a user submits a query, the retriever searches the knowledge base for relevant documents. These documents are then concatenated with the original query to form an augmented prompt. The language model uses this augmented context to generate a more accurate and grounded response.
+
+Advantages of RAG:
+- Reduces hallucination by grounding responses in retrieved facts
+- Allows updating knowledge without retraining the model
+- Provides citations and traceable sources for generated content
+- More cost-effective than full model fine-tuning for domain adaptation
+
+LightRAG:
+LightRAG is an advanced RAG framework developed by HKUDS that uses knowledge graphs alongside vector embeddings. It supports multiple query modes: local (entity-specific), global (relationship-level), hybrid, naive, and mix modes. LightRAG builds a knowledge graph during indexing, capturing entity relationships that enable more contextually aware retrieval compared to standard chunk-based RAG systems.
+
+RAG-Critic:
+RAG-Critic is a framework from RUC-NLPIR (ACL 2025) that adds an automatic error detection and correction layer on top of RAG systems. It classifies RAG errors into a hierarchical taxonomy and uses an agentic workflow to correct identified errors. The Planning Agent analyzes errors and determines correction strategies, while the Execution Agent implements fixes through targeted retrieval or answer regeneration.
+
+Common RAG Errors:
+1. Incomplete Information: The retrieved context is insufficient to answer the query fully.
+2. Irrelevant Information: Retrieved documents are not related to the query.
+3. Erroneous Information: The knowledge base contains factually incorrect content.
+4. Incomplete Response: The generated answer omits key information.
+5. Inaccurate Response: The answer contains factual or contextual errors.
+6. Irrelevant Response: The answer does not address the actual question.
+7. Verbose Response: The answer is unnecessarily long or repetitive.
+
+CriticRAG Integration:
+CriticRAG combines LightRAG's graph-based dual-level retrieval with RAG-Critic's error correction agentic workflow. LightRAG handles the initial retrieval and generation using knowledge graphs and vector search. The Critic module then evaluates the generated answer, identifies error types using the RAG-Critic taxonomy, and triggers appropriate correction strategies: query rewriting for retrieval errors, or direct answer correction for generation errors.

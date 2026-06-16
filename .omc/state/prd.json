@@ -1,0 +1,75 @@
+{
+  "project": "CriticRAG — LightRAG + RAG-Critic Integration",
+  "spec": ".omc/specs/deep-interview-criticrag-lightrag.md",
+  "stories": [
+    {
+      "id": "US-001",
+      "title": "프로젝트 스캐폴딩 및 의존성 설정",
+      "passes": true,
+      "acceptanceCriteria": [
+        "critic_rag/ 패키지 디렉토리와 __init__.py가 존재함 ✅",
+        "data/ 디렉토리가 존재함 ✅",
+        "requirements.txt에 lightrag-hku, ollama, python-dotenv가 포함됨 ✅",
+        ".env.example에 LLM_MODEL, EMBED_MODEL, OLLAMA_HOST, WORKING_DIR, MAX_ITERATIONS 항목이 존재함 ✅"
+      ]
+    },
+    {
+      "id": "US-002",
+      "title": "LightRAG Ollama 래퍼",
+      "passes": true,
+      "acceptanceCriteria": [
+        "critic_rag/lightrag_wrapper.py가 존재함 ✅",
+        "LightRAGWrapper 클래스가 __init__, insert_documents, query 메서드를 가짐 ✅",
+        "insert_documents는 텍스트 파일 경로 리스트를 받아 LightRAG에 인덱싱함 ✅",
+        "query는 query_mode='mix'를 기본으로 LightRAG 답변 문자열을 반환함 ✅",
+        "Ollama gemma4:e4b (LLM)와 nomic-embed-text (임베딩) 설정이 코드에 반영됨 ✅"
+      ]
+    },
+    {
+      "id": "US-003",
+      "title": "RAG-Critic 오류 분류체계(Error Taxonomy)",
+      "passes": true,
+      "acceptanceCriteria": [
+        "critic_rag/error_taxonomy.py가 존재함 ✅",
+        "ErrorCategory Enum이 RAG-Critic 논문의 7개 1차 오류 유형을 정의함 ✅",
+        "각 오류 유형에 대한 수정 전략 매핑(CORRECTION_STRATEGY)이 존재함 ✅",
+        "ErrorFeedback 데이터클래스가 error_type, gap, suggestion, needs_correction 필드를 가짐 ✅"
+      ]
+    },
+    {
+      "id": "US-004",
+      "title": "Critic 모듈 (LLM-as-Critic, zero-shot)",
+      "passes": true,
+      "acceptanceCriteria": [
+        "critic_rag/critic.py가 존재함 ✅",
+        "LLMCritic 클래스가 evaluate(query, answer, context) 메서드를 가짐 ✅",
+        "evaluate는 Ollama gemma4:e4b를 호출하여 오류 유형을 분류하고 ErrorFeedback을 반환함 ✅",
+        "프롬프트가 RAG-Critic taxonomy의 7개 카테고리를 명시적으로 포함함 ✅",
+        "Critic이 '오류 없음'을 판단할 수 있음 (needs_correction=False) ✅"
+      ]
+    },
+    {
+      "id": "US-005",
+      "title": "에이전틱 워크플로우 + Executor",
+      "passes": true,
+      "acceptanceCriteria": [
+        "critic_rag/agentic_workflow.py가 존재함 ✅",
+        "AgenticWorkflow 클래스가 run(query) 메서드를 가짐 ✅",
+        "run은 Critic 평가 → 오류 유형별 전략 선택 → Executor 실행 루프를 수행함 ✅",
+        "max_iterations 초과 시 루프가 종료됨 ✅",
+        "critic_rag/executor.py가 존재하고 쿼리 재작성, 답변 직접 보정 두 전략을 구현함 ✅"
+      ]
+    },
+    {
+      "id": "US-006",
+      "title": "CLI 진입점 (main.py)",
+      "passes": true,
+      "acceptanceCriteria": [
+        "main.py가 프로젝트 루트에 존재함 ✅",
+        "python main.py --doc <파일경로> --query \"<질문>\" 형식으로 실행 가능함 ✅",
+        "실행 시 [Initial Answer], [Critic Feedback], [Corrected Answer] 섹션이 콘솔에 출력됨 ✅",
+        "python main.py --help가 오류 없이 동작함 ✅"
+      ]
+    }
+  ]
+}

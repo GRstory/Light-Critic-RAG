@@ -1,0 +1,94 @@
+{
+  "doc-f283934f47509bd1b9b3c2e07bedf91e": {
+    "relation_pairs": [
+      [
+        "Augmented Prompt",
+        "Knowledge Base Documents"
+      ],
+      [
+        "HKUDS",
+        "LightRAG"
+      ],
+      [
+        "Knowledge Sources",
+        "RAG-Critic"
+      ],
+      [
+        "Knowledge Graphs",
+        "Local Mode"
+      ],
+      [
+        "Knowledge Base",
+        "Vector Embeddings"
+      ],
+      [
+        "Knowledge Sources",
+        "Retrieval Augmented Generation (RAG)"
+      ],
+      [
+        "Execution Agent",
+        "RAG-Critic"
+      ],
+      [
+        "LightRAG",
+        "Local Mode"
+      ],
+      [
+        "Augmented Prompt",
+        "Reader/Generator"
+      ],
+      [
+        "Keywords Matching",
+        "Retriever"
+      ],
+      [
+        "RAG-Critic",
+        "Retrieval Augmented Generation (RAG)"
+      ],
+      [
+        "Execution Agent",
+        "Query Rewriting"
+      ],
+      [
+        "Query",
+        "Retriever"
+      ],
+      [
+        "Retriever",
+        "Vector Similarity Search"
+      ],
+      [
+        "CriticRAG",
+        "LightRAG"
+      ],
+      [
+        "Large Language Model (LLM)",
+        "Retrieval Augmented Generation (RAG)"
+      ],
+      [
+        "Knowledge Base",
+        "Retriever"
+      ],
+      [
+        "Inaccurate Response",
+        "Planning Agent"
+      ],
+      [
+        "Planning Agent",
+        "RAG-Critic"
+      ],
+      [
+        "Global Mode",
+        "LightRAG"
+      ],
+      [
+        "Knowledge Graphs",
+        "LightRAG"
+      ]
+    ],
+    "count": 21,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "doc-f283934f47509bd1b9b3c2e07bedf91e"
+  }
+}

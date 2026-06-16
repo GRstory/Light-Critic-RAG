@@ -1,0 +1,42 @@
+{
+  "doc-f283934f47509bd1b9b3c2e07bedf91e": {
+    "entity_names": [
+      "Local Mode",
+      "Augmented Prompt",
+      "Vector Similarity Search",
+      "CriticRAG",
+      "Retriever",
+      "HKUDS",
+      "Keywords Matching",
+      "Reader/Generator",
+      "Erroneous Information",
+      "Naive Mode",
+      "Inaccurate Response",
+      "Large Language Model (LLM)",
+      "Incomplete Response",
+      "Knowledge Graphs",
+      "RAG-Critic",
+      "Vector Embeddings",
+      "Retrieval Augmented Generation (RAG)",
+      "Irrelevant Response",
+      "Knowledge Sources",
+      "Verbose Response",
+      "Planning Agent",
+      "Irrelevant Information",
+      "Query",
+      "Execution Agent",
+      "Knowledge Base",
+      "Incomplete Information",
+      "Mix Modes",
+      "Global Mode",
+      "LightRAG",
+      "Knowledge Base Documents",
+      "Hybrid Mode",
+      "Query Rewriting"
+    ],
+    "count": 32,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "doc-f283934f47509bd1b9b3c2e07bedf91e"
+  }
+}

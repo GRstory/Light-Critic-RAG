@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "ab1aa2503c1212bc5",
+      "agent_type": "oh-my-claudecode:architect",
+      "started_at": "2026-06-14T02:30:13.621Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-14T02:32:14.347Z",
+      "duration_ms": 120726
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-06-14T02:32:14.461Z"
+}

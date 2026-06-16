@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"c:\\\\Users\\\\EmberCove.DESKTOP-JMH4MOP\\\\Desktop\\\\RAG\\\\2025.acl-long.179.pdf\",\"pages\":\"1-8\"}",
+  "error": "pdftoppm failed: Command 'pdftoppm' not found or is in an unsafe location (current directory)",
+  "timestamp": "2026-06-14T04:54:37.984Z",
+  "retry_count": 1
+}

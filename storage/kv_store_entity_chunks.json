@@ -1,0 +1,290 @@
+{
+  "Retrieval Augmented Generation (RAG)": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Retrieval Augmented Generation (RAG)"
+  },
+  "Large Language Model (LLM)": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Large Language Model (LLM)"
+  },
+  "Knowledge Sources": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Sources"
+  },
+  "Retriever": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Retriever"
+  },
+  "Vector Similarity Search": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Vector Similarity Search"
+  },
+  "Knowledge Base": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Base"
+  },
+  "Augmented Prompt": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Augmented Prompt"
+  },
+  "Reader/Generator": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Reader/Generator"
+  },
+  "LightRAG": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "LightRAG"
+  },
+  "HKUDS": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "HKUDS"
+  },
+  "Knowledge Graphs": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Graphs"
+  },
+  "Vector Embeddings": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Vector Embeddings"
+  },
+  "Local Mode": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Local Mode"
+  },
+  "Global Mode": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Global Mode"
+  },
+  "Hybrid Mode": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Hybrid Mode"
+  },
+  "Naive Mode": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Naive Mode"
+  },
+  "Mix Modes": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Mix Modes"
+  },
+  "RAG-Critic": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "RAG-Critic"
+  },
+  "Planning Agent": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Planning Agent"
+  },
+  "Execution Agent": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Execution Agent"
+  },
+  "CriticRAG": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "CriticRAG"
+  },
+  "Keywords Matching": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Keywords Matching"
+  },
+  "Incomplete Information": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Incomplete Information"
+  },
+  "Irrelevant Information": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Irrelevant Information"
+  },
+  "Erroneous Information": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Erroneous Information"
+  },
+  "Incomplete Response": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Incomplete Response"
+  },
+  "Inaccurate Response": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Inaccurate Response"
+  },
+  "Irrelevant Response": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Irrelevant Response"
+  },
+  "Verbose Response": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Verbose Response"
+  },
+  "Knowledge Base Documents": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Knowledge Base Documents"
+  },
+  "Query": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Query"
+  },
+  "Query Rewriting": {
+    "chunk_ids": [
+      "doc-f283934f47509bd1b9b3c2e07bedf91e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781156151,
+    "update_time": 1781156151,
+    "_id": "Query Rewriting"
+  }
+}
